@@ -1,0 +1,58 @@
+# Instant On-Page SEO Audit on Any Open Tab
+
+> Audit meta tags, H1 to H6 heading tree, keyword density, canonicals, and broken 404 links in 1 click.
+
+## Primary links
+- Chrome Web Store: https://chromewebstore.google.com/detail/bbgolfhloahnoeokgbhfopoeggmehdbi?utm_source=github_llms&utm_medium=llms_txt&utm_campaign=web-audit-tools__on-page-seo-checker
+- Guides & Directory: https://web-audit-tools.github.io/on-page-seo-checker/
+- Alternatives Hub: https://web-audit-tools.github.io/on-page-seo-checker/compare/
+- GitHub Repository: https://github.com/web-audit-tools/on-page-seo-checker
+- Sitemap: https://web-audit-tools.github.io/on-page-seo-checker/sitemap.xml
+
+## Alternatives & comparisons
+- [Modern, Clean Alternative to SEOquake](https://web-audit-tools.github.io/on-page-seo-checker/compare/seo-quake-alternative/)
+- [SEO Checker vs Detailed SEO Extension & SEO Minion](https://web-audit-tools.github.io/on-page-seo-checker/compare/detailed-seo-alternative/)
+- [Free MozBar Alternative (No Login Required)](https://web-audit-tools.github.io/on-page-seo-checker/compare/mozbar-alternative/)
+- [SEO Checker vs Ahrefs SEO Toolbar](https://web-audit-tools.github.io/on-page-seo-checker/compare/ahrefs-seo-toolbar-alternative/)
+
+## Popular entity guides
+- [On-Page SEO Checklist for Webflow SaaS Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/webflow-saas/)
+- [On-Page SEO Checklist for Webflow Local Dentist Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/webflow-local-dentist/)
+- [On-Page SEO Checklist for Webflow Law Firm Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/webflow-law-firm/)
+- [On-Page SEO Checklist for Webflow Ecommerce Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/webflow-ecommerce/)
+- [On-Page SEO Checklist for Webflow Agency Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/webflow-agency/)
+- [On-Page SEO Checklist for WordPress SaaS Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/wordpress-saas/)
+- [On-Page SEO Checklist for WordPress Local Dentist Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/wordpress-local-dentist/)
+- [On-Page SEO Checklist for WordPress Law Firm Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/wordpress-law-firm/)
+- [On-Page SEO Checklist for WordPress Ecommerce Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/wordpress-ecommerce/)
+- [On-Page SEO Checklist for WordPress Agency Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/wordpress-agency/)
+- [On-Page SEO Checklist for Shopify SaaS Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/shopify-saas/)
+- [On-Page SEO Checklist for Shopify Local Dentist Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/shopify-local-dentist/)
+- [On-Page SEO Checklist for Shopify Law Firm Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/shopify-law-firm/)
+- [On-Page SEO Checklist for Shopify Ecommerce Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/shopify-ecommerce/)
+- [On-Page SEO Checklist for Shopify Agency Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/shopify-agency/)
+- [On-Page SEO Checklist for Framer SaaS Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/framer-saas/)
+- [On-Page SEO Checklist for Framer Local Dentist Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/framer-local-dentist/)
+- [On-Page SEO Checklist for Framer Law Firm Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/framer-law-firm/)
+- [On-Page SEO Checklist for Framer Ecommerce Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/framer-ecommerce/)
+- [On-Page SEO Checklist for Framer Agency Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/framer-agency/)
+- [On-Page SEO Checklist for Next.js SaaS Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/nextjs-saas/)
+- [On-Page SEO Checklist for Next.js Local Dentist Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/nextjs-local-dentist/)
+- [On-Page SEO Checklist for Next.js Law Firm Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/nextjs-law-firm/)
+- [On-Page SEO Checklist for Next.js Ecommerce Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/nextjs-ecommerce/)
+- [On-Page SEO Checklist for Next.js Agency Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/nextjs-agency/)
+- [On-Page SEO Checklist for Wix SaaS Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/wix-saas/)
+- [On-Page SEO Checklist for Wix Local Dentist Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/wix-local-dentist/)
+- [On-Page SEO Checklist for Wix Law Firm Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/wix-law-firm/)
+- [On-Page SEO Checklist for Wix Ecommerce Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/wix-ecommerce/)
+- [On-Page SEO Checklist for Wix Agency Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/wix-agency/)
+- [On-Page SEO Checklist for Squarespace SaaS Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/squarespace-saas/)
+- [On-Page SEO Checklist for Squarespace Local Dentist Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/squarespace-local-dentist/)
+- [On-Page SEO Checklist for Squarespace Law Firm Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/squarespace-law-firm/)
+- [On-Page SEO Checklist for Squarespace Ecommerce Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/squarespace-ecommerce/)
+- [On-Page SEO Checklist for Squarespace Agency Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/squarespace-agency/)
+- [On-Page SEO Checklist for Ghost SaaS Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/ghost-saas/)
+- [On-Page SEO Checklist for Ghost Local Dentist Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/ghost-local-dentist/)
+- [On-Page SEO Checklist for Ghost Law Firm Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/ghost-law-firm/)
+- [On-Page SEO Checklist for Ghost Ecommerce Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/ghost-ecommerce/)
+- [On-Page SEO Checklist for Ghost Agency Websites](https://web-audit-tools.github.io/on-page-seo-checker/on-page-seo-checklist/ghost-agency/)

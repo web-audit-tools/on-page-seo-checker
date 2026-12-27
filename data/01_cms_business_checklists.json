@@ -1,0 +1,317 @@
+[
+  {
+    "cms": "Webflow",
+    "business_type": "SaaS",
+    "cms_quirk": "Disable indexing on the *.webflow.io staging subdomain and audit auto-generated CMS slug paths",
+    "priority_schema": "SoftwareApplication + FAQPage + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and saas schema on Webflow"
+  },
+  {
+    "cms": "Webflow",
+    "business_type": "Local Dentist",
+    "cms_quirk": "Disable indexing on the *.webflow.io staging subdomain and audit auto-generated CMS slug paths",
+    "priority_schema": "Dentist / LocalBusiness + GeoCoordinates + OpeningHoursSpecification",
+    "critical_check": "Audit single H1, sitemap coverage, and local dentist schema on Webflow"
+  },
+  {
+    "cms": "Webflow",
+    "business_type": "Law Firm",
+    "cms_quirk": "Disable indexing on the *.webflow.io staging subdomain and audit auto-generated CMS slug paths",
+    "priority_schema": "LegalService / Attorney + FAQPage",
+    "critical_check": "Audit single H1, sitemap coverage, and law firm schema on Webflow"
+  },
+  {
+    "cms": "Webflow",
+    "business_type": "Ecommerce",
+    "cms_quirk": "Disable indexing on the *.webflow.io staging subdomain and audit auto-generated CMS slug paths",
+    "priority_schema": "Product + Offer + AggregateRating + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and ecommerce schema on Webflow"
+  },
+  {
+    "cms": "Webflow",
+    "business_type": "Agency",
+    "cms_quirk": "Disable indexing on the *.webflow.io staging subdomain and audit auto-generated CMS slug paths",
+    "priority_schema": "ProfessionalService + CaseStudy/CreativeWork",
+    "critical_check": "Audit single H1, sitemap coverage, and agency schema on Webflow"
+  },
+  {
+    "cms": "WordPress",
+    "business_type": "SaaS",
+    "cms_quirk": "Prune thin tag/date archives and check for duplicate canonicals from overlapping SEO plugins",
+    "priority_schema": "SoftwareApplication + FAQPage + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and saas schema on WordPress"
+  },
+  {
+    "cms": "WordPress",
+    "business_type": "Local Dentist",
+    "cms_quirk": "Prune thin tag/date archives and check for duplicate canonicals from overlapping SEO plugins",
+    "priority_schema": "Dentist / LocalBusiness + GeoCoordinates + OpeningHoursSpecification",
+    "critical_check": "Audit single H1, sitemap coverage, and local dentist schema on WordPress"
+  },
+  {
+    "cms": "WordPress",
+    "business_type": "Law Firm",
+    "cms_quirk": "Prune thin tag/date archives and check for duplicate canonicals from overlapping SEO plugins",
+    "priority_schema": "LegalService / Attorney + FAQPage",
+    "critical_check": "Audit single H1, sitemap coverage, and law firm schema on WordPress"
+  },
+  {
+    "cms": "WordPress",
+    "business_type": "Ecommerce",
+    "cms_quirk": "Prune thin tag/date archives and check for duplicate canonicals from overlapping SEO plugins",
+    "priority_schema": "Product + Offer + AggregateRating + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and ecommerce schema on WordPress"
+  },
+  {
+    "cms": "WordPress",
+    "business_type": "Agency",
+    "cms_quirk": "Prune thin tag/date archives and check for duplicate canonicals from overlapping SEO plugins",
+    "priority_schema": "ProfessionalService + CaseStudy/CreativeWork",
+    "critical_check": "Audit single H1, sitemap coverage, and agency schema on WordPress"
+  },
+  {
+    "cms": "Shopify",
+    "business_type": "SaaS",
+    "cms_quirk": "Canonicalize /collections/*/products/* URLs to /products/* to stop duplicate product indexing",
+    "priority_schema": "SoftwareApplication + FAQPage + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and saas schema on Shopify"
+  },
+  {
+    "cms": "Shopify",
+    "business_type": "Local Dentist",
+    "cms_quirk": "Canonicalize /collections/*/products/* URLs to /products/* to stop duplicate product indexing",
+    "priority_schema": "Dentist / LocalBusiness + GeoCoordinates + OpeningHoursSpecification",
+    "critical_check": "Audit single H1, sitemap coverage, and local dentist schema on Shopify"
+  },
+  {
+    "cms": "Shopify",
+    "business_type": "Law Firm",
+    "cms_quirk": "Canonicalize /collections/*/products/* URLs to /products/* to stop duplicate product indexing",
+    "priority_schema": "LegalService / Attorney + FAQPage",
+    "critical_check": "Audit single H1, sitemap coverage, and law firm schema on Shopify"
+  },
+  {
+    "cms": "Shopify",
+    "business_type": "Ecommerce",
+    "cms_quirk": "Canonicalize /collections/*/products/* URLs to /products/* to stop duplicate product indexing",
+    "priority_schema": "Product + Offer + AggregateRating + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and ecommerce schema on Shopify"
+  },
+  {
+    "cms": "Shopify",
+    "business_type": "Agency",
+    "cms_quirk": "Canonicalize /collections/*/products/* URLs to /products/* to stop duplicate product indexing",
+    "priority_schema": "ProfessionalService + CaseStudy/CreativeWork",
+    "critical_check": "Audit single H1, sitemap coverage, and agency schema on Shopify"
+  },
+  {
+    "cms": "Framer",
+    "business_type": "SaaS",
+    "cms_quirk": "Check that canvas text layers map to a single semantic H1 and clean meta tags on every route",
+    "priority_schema": "SoftwareApplication + FAQPage + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and saas schema on Framer"
+  },
+  {
+    "cms": "Framer",
+    "business_type": "Local Dentist",
+    "cms_quirk": "Check that canvas text layers map to a single semantic H1 and clean meta tags on every route",
+    "priority_schema": "Dentist / LocalBusiness + GeoCoordinates + OpeningHoursSpecification",
+    "critical_check": "Audit single H1, sitemap coverage, and local dentist schema on Framer"
+  },
+  {
+    "cms": "Framer",
+    "business_type": "Law Firm",
+    "cms_quirk": "Check that canvas text layers map to a single semantic H1 and clean meta tags on every route",
+    "priority_schema": "LegalService / Attorney + FAQPage",
+    "critical_check": "Audit single H1, sitemap coverage, and law firm schema on Framer"
+  },
+  {
+    "cms": "Framer",
+    "business_type": "Ecommerce",
+    "cms_quirk": "Check that canvas text layers map to a single semantic H1 and clean meta tags on every route",
+    "priority_schema": "Product + Offer + AggregateRating + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and ecommerce schema on Framer"
+  },
+  {
+    "cms": "Framer",
+    "business_type": "Agency",
+    "cms_quirk": "Check that canvas text layers map to a single semantic H1 and clean meta tags on every route",
+    "priority_schema": "ProfessionalService + CaseStudy/CreativeWork",
+    "critical_check": "Audit single H1, sitemap coverage, and agency schema on Framer"
+  },
+  {
+    "cms": "Next.js",
+    "business_type": "SaaS",
+    "cms_quirk": "Confirm generateMetadata emits server-rendered title/description instead of client-only updates",
+    "priority_schema": "SoftwareApplication + FAQPage + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and saas schema on Next.js"
+  },
+  {
+    "cms": "Next.js",
+    "business_type": "Local Dentist",
+    "cms_quirk": "Confirm generateMetadata emits server-rendered title/description instead of client-only updates",
+    "priority_schema": "Dentist / LocalBusiness + GeoCoordinates + OpeningHoursSpecification",
+    "critical_check": "Audit single H1, sitemap coverage, and local dentist schema on Next.js"
+  },
+  {
+    "cms": "Next.js",
+    "business_type": "Law Firm",
+    "cms_quirk": "Confirm generateMetadata emits server-rendered title/description instead of client-only updates",
+    "priority_schema": "LegalService / Attorney + FAQPage",
+    "critical_check": "Audit single H1, sitemap coverage, and law firm schema on Next.js"
+  },
+  {
+    "cms": "Next.js",
+    "business_type": "Ecommerce",
+    "cms_quirk": "Confirm generateMetadata emits server-rendered title/description instead of client-only updates",
+    "priority_schema": "Product + Offer + AggregateRating + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and ecommerce schema on Next.js"
+  },
+  {
+    "cms": "Next.js",
+    "business_type": "Agency",
+    "cms_quirk": "Confirm generateMetadata emits server-rendered title/description instead of client-only updates",
+    "priority_schema": "ProfessionalService + CaseStudy/CreativeWork",
+    "critical_check": "Audit single H1, sitemap coverage, and agency schema on Next.js"
+  },
+  {
+    "cms": "Wix",
+    "business_type": "SaaS",
+    "cms_quirk": "Audit heavy client JS bundles and strip tracking query parameters from canonical links",
+    "priority_schema": "SoftwareApplication + FAQPage + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and saas schema on Wix"
+  },
+  {
+    "cms": "Wix",
+    "business_type": "Local Dentist",
+    "cms_quirk": "Audit heavy client JS bundles and strip tracking query parameters from canonical links",
+    "priority_schema": "Dentist / LocalBusiness + GeoCoordinates + OpeningHoursSpecification",
+    "critical_check": "Audit single H1, sitemap coverage, and local dentist schema on Wix"
+  },
+  {
+    "cms": "Wix",
+    "business_type": "Law Firm",
+    "cms_quirk": "Audit heavy client JS bundles and strip tracking query parameters from canonical links",
+    "priority_schema": "LegalService / Attorney + FAQPage",
+    "critical_check": "Audit single H1, sitemap coverage, and law firm schema on Wix"
+  },
+  {
+    "cms": "Wix",
+    "business_type": "Ecommerce",
+    "cms_quirk": "Audit heavy client JS bundles and strip tracking query parameters from canonical links",
+    "priority_schema": "Product + Offer + AggregateRating + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and ecommerce schema on Wix"
+  },
+  {
+    "cms": "Wix",
+    "business_type": "Agency",
+    "cms_quirk": "Audit heavy client JS bundles and strip tracking query parameters from canonical links",
+    "priority_schema": "ProfessionalService + CaseStudy/CreativeWork",
+    "critical_check": "Audit single H1, sitemap coverage, and agency schema on Wix"
+  },
+  {
+    "cms": "Squarespace",
+    "business_type": "SaaS",
+    "cms_quirk": "Prevent /home duplicate slug indexing and rename camera-default image filenames before upload",
+    "priority_schema": "SoftwareApplication + FAQPage + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and saas schema on Squarespace"
+  },
+  {
+    "cms": "Squarespace",
+    "business_type": "Local Dentist",
+    "cms_quirk": "Prevent /home duplicate slug indexing and rename camera-default image filenames before upload",
+    "priority_schema": "Dentist / LocalBusiness + GeoCoordinates + OpeningHoursSpecification",
+    "critical_check": "Audit single H1, sitemap coverage, and local dentist schema on Squarespace"
+  },
+  {
+    "cms": "Squarespace",
+    "business_type": "Law Firm",
+    "cms_quirk": "Prevent /home duplicate slug indexing and rename camera-default image filenames before upload",
+    "priority_schema": "LegalService / Attorney + FAQPage",
+    "critical_check": "Audit single H1, sitemap coverage, and law firm schema on Squarespace"
+  },
+  {
+    "cms": "Squarespace",
+    "business_type": "Ecommerce",
+    "cms_quirk": "Prevent /home duplicate slug indexing and rename camera-default image filenames before upload",
+    "priority_schema": "Product + Offer + AggregateRating + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and ecommerce schema on Squarespace"
+  },
+  {
+    "cms": "Squarespace",
+    "business_type": "Agency",
+    "cms_quirk": "Prevent /home duplicate slug indexing and rename camera-default image filenames before upload",
+    "priority_schema": "ProfessionalService + CaseStudy/CreativeWork",
+    "critical_check": "Audit single H1, sitemap coverage, and agency schema on Squarespace"
+  },
+  {
+    "cms": "Ghost",
+    "business_type": "SaaS",
+    "cms_quirk": "Verify canonical tags on tag/author pagination pages and exclude internal RSS helpers from sitemaps",
+    "priority_schema": "SoftwareApplication + FAQPage + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and saas schema on Ghost"
+  },
+  {
+    "cms": "Ghost",
+    "business_type": "Local Dentist",
+    "cms_quirk": "Verify canonical tags on tag/author pagination pages and exclude internal RSS helpers from sitemaps",
+    "priority_schema": "Dentist / LocalBusiness + GeoCoordinates + OpeningHoursSpecification",
+    "critical_check": "Audit single H1, sitemap coverage, and local dentist schema on Ghost"
+  },
+  {
+    "cms": "Ghost",
+    "business_type": "Law Firm",
+    "cms_quirk": "Verify canonical tags on tag/author pagination pages and exclude internal RSS helpers from sitemaps",
+    "priority_schema": "LegalService / Attorney + FAQPage",
+    "critical_check": "Audit single H1, sitemap coverage, and law firm schema on Ghost"
+  },
+  {
+    "cms": "Ghost",
+    "business_type": "Ecommerce",
+    "cms_quirk": "Verify canonical tags on tag/author pagination pages and exclude internal RSS helpers from sitemaps",
+    "priority_schema": "Product + Offer + AggregateRating + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and ecommerce schema on Ghost"
+  },
+  {
+    "cms": "Ghost",
+    "business_type": "Agency",
+    "cms_quirk": "Verify canonical tags on tag/author pagination pages and exclude internal RSS helpers from sitemaps",
+    "priority_schema": "ProfessionalService + CaseStudy/CreativeWork",
+    "critical_check": "Audit single H1, sitemap coverage, and agency schema on Ghost"
+  },
+  {
+    "cms": "Tilda",
+    "business_type": "SaaS",
+    "cms_quirk": "Zero-block layouts often emit multiple H1 tags or missing alt text across responsive breakpoints",
+    "priority_schema": "SoftwareApplication + FAQPage + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and saas schema on Tilda"
+  },
+  {
+    "cms": "Tilda",
+    "business_type": "Local Dentist",
+    "cms_quirk": "Zero-block layouts often emit multiple H1 tags or missing alt text across responsive breakpoints",
+    "priority_schema": "Dentist / LocalBusiness + GeoCoordinates + OpeningHoursSpecification",
+    "critical_check": "Audit single H1, sitemap coverage, and local dentist schema on Tilda"
+  },
+  {
+    "cms": "Tilda",
+    "business_type": "Law Firm",
+    "cms_quirk": "Zero-block layouts often emit multiple H1 tags or missing alt text across responsive breakpoints",
+    "priority_schema": "LegalService / Attorney + FAQPage",
+    "critical_check": "Audit single H1, sitemap coverage, and law firm schema on Tilda"
+  },
+  {
+    "cms": "Tilda",
+    "business_type": "Ecommerce",
+    "cms_quirk": "Zero-block layouts often emit multiple H1 tags or missing alt text across responsive breakpoints",
+    "priority_schema": "Product + Offer + AggregateRating + BreadcrumbList",
+    "critical_check": "Audit single H1, sitemap coverage, and ecommerce schema on Tilda"
+  },
+  {
+    "cms": "Tilda",
+    "business_type": "Agency",
+    "cms_quirk": "Zero-block layouts often emit multiple H1 tags or missing alt text across responsive breakpoints",
+    "priority_schema": "ProfessionalService + CaseStudy/CreativeWork",
+    "critical_check": "Audit single H1, sitemap coverage, and agency schema on Tilda"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "issue_name": "Missing Canonical Tag",
+    "severity": "Critical",
+    "quick_fix": "Add a self-referencing <link rel=\"canonical\"> to prevent duplicate URLs."
+  },
+  {
+    "issue_name": "Multiple H1 Tags",
+    "severity": "Moderate",
+    "quick_fix": "Use one clear primary H1 per page and nest sections under H2 to H3."
+  },
+  {
+    "issue_name": "Missing H1 Tag",
+    "severity": "Serious",
+    "quick_fix": "Give every page a descriptive H1 matching the search intent."
+  },
+  {
+    "issue_name": "Missing Meta Description",
+    "severity": "Moderate",
+    "quick_fix": "Write a compelling 140 to 155 character summary to lift CTR."
+  },
+  {
+    "issue_name": "Meta Title Too Long",
+    "severity": "Moderate",
+    "quick_fix": "Keep titles under ~60 chars so Google doesn't truncate key terms."
+  },
+  {
+    "issue_name": "Missing Meta Title",
+    "severity": "Critical",
+    "quick_fix": "Every indexable page must have a unique <title> tag."
+  },
+  {
+    "issue_name": "Duplicate Title Tags",
+    "severity": "Serious",
+    "quick_fix": "Differentiate page titles with specific entity/modifier words."
+  },
+  {
+    "issue_name": "Broken Outbound Links (404)",
+    "severity": "Moderate",
+    "quick_fix": "Replace or remove dead external links hurting UX & trust."
+  },
+  {
+    "issue_name": "Broken Internal Links (404)",
+    "severity": "Critical",
+    "quick_fix": "Fix internal links pointing to deleted or renamed URLs."
+  },
+  {
+    "issue_name": "Missing Image Alt Text",
+    "severity": "Moderate",
+    "quick_fix": "Describe informative images clearly for SEO and accessibility."
+  },
+  {
+    "issue_name": "Accidental Noindex Tag",
+    "severity": "Critical",
+    "quick_fix": "Remove meta robots noindex from important landing pages."
+  },
+  {
+    "issue_name": "Missing Open Graph Tags",
+    "severity": "Minor",
+    "quick_fix": "Add og:title, og:description & og:image for clean social previews."
+  },
+  {
+    "issue_name": "Missing Twitter Card Tags",
+    "severity": "Minor",
+    "quick_fix": "Ensure X/Slack link previews render crisp large cards."
+  },
+  {
+    "issue_name": "Skipped Heading Levels",
+    "severity": "Minor",
+    "quick_fix": "Avoid jumping straight from H1 to H4: keep H1 → H2 → H3 logical."
+  },
+  {
+    "issue_name": "Missing Viewport Meta Tag",
+    "severity": "Critical",
+    "quick_fix": "Include responsive viewport tag for mobile-first indexing."
+  },
+  {
+    "issue_name": "Missing HTML Lang Attribute",
+    "severity": "Moderate",
+    "quick_fix": "Set lang=\"en\" (or locale) on <html> for search engines."
+  },
+  {
+    "issue_name": "Thin Content Warning",
+    "severity": "Serious",
+    "quick_fix": "Expand pages with real answers, tables, examples & unique data."
+  },
+  {
+    "issue_name": "Keyword Stuffing Risk",
+    "severity": "Moderate",
+    "quick_fix": "Keep keyword density natural and prioritize topic coverage."
+  },
+  {
+    "issue_name": "Missing Schema Markup",
+    "severity": "Moderate",
+    "quick_fix": "Add JSON-LD (FAQPage, Article, Product, LocalBusiness)."
+  },
+  {
+    "issue_name": "Non-Descriptive Anchor Text",
+    "severity": "Minor",
+    "quick_fix": "Replace 'click here' / 'read more' with descriptive link text."
+  },
+  {
+    "issue_name": "Orphan Page (No Internal Links)",
+    "severity": "Serious",
+    "quick_fix": "Link every important page from hubs, nav, or related blocks."
+  },
+  {
+    "issue_name": "Redirect Chains (301→301)",
+    "severity": "Moderate",
+    "quick_fix": "Point internal links straight to the final 200 OK destination."
+  },
+  {
+    "issue_name": "HTTP Mixed Content",
+    "severity": "Serious",
+    "quick_fix": "Upgrade all asset/image links from http:// to https://."
+  },
+  {
+    "issue_name": "Oversized Images (Slow LCP)",
+    "severity": "Serious",
+    "quick_fix": "Compress hero images and serve modern WebP/AVIF formats."
+  },
+  {
+    "issue_name": "Missing Width/Height on Images",
+    "severity": "Moderate",
+    "quick_fix": "Set dimensions to eliminate CLS layout shift."
+  },
+  {
+    "issue_name": "Empty Link Tags",
+    "severity": "Moderate",
+    "quick_fix": "Ensure every icon link has visible text or an aria-label."
+  },
+  {
+    "issue_name": "Duplicate Meta Descriptions",
+    "severity": "Minor",
+    "quick_fix": "Customize snippets per page to reflect unique value."
+  },
+  {
+    "issue_name": "Title & H1 Mismatch",
+    "severity": "Minor",
+    "quick_fix": "Align H1 closely with the meta title for strong intent signals."
+  },
+  {
+    "issue_name": "Deep URL Structure",
+    "severity": "Minor",
+    "quick_fix": "Keep key money/pSEO pages within 2 to 3 clicks of the homepage."
+  },
+  {
+    "issue_name": "Underscores in URLs",
+    "severity": "Minor",
+    "quick_fix": "Prefer clean hyphens over underscores in new URL slugs."
+  },
+  {
+    "issue_name": "Uppercase URLs",
+    "severity": "Minor",
+    "quick_fix": "Normalize slugs to lowercase to prevent duplicate paths."
+  },
+  {
+    "issue_name": "Missing Robots.txt",
+    "severity": "Serious",
+    "quick_fix": "Serve a valid /robots.txt referencing your XML sitemap."
+  },
+  {
+    "issue_name": "Missing Sitemap Reference",
+    "severity": "Moderate",
+    "quick_fix": "List your sitemap URL in robots.txt and Google Search Console."
+  },
+  {
+    "issue_name": "Missing Hreflang Reciprocity",
+    "severity": "Serious",
+    "quick_fix": "Ensure multi-language pages link back to each other accurately."
+  },
+  {
+    "issue_name": "No Author / Date Signals",
+    "severity": "Moderate",
+    "quick_fix": "Show author bio and updated date on guides and reviews."
+  },
+  {
+    "issue_name": "Blocking Important JS/CSS",
+    "severity": "Critical",
+    "quick_fix": "Allow search crawlers to fetch CSS/JS needed to render pages."
+  },
+  {
+    "issue_name": "Too Many Outbound Links",
+    "severity": "Minor",
+    "quick_fix": "Keep outbound references curated and relevant."
+  },
+  {
+    "issue_name": "No Internal Breadcrumbs",
+    "severity": "Minor",
+    "quick_fix": "Add breadcrumb navigation + BreadcrumbList schema."
+  },
+  {
+    "issue_name": "Soft 404 Pages",
+    "severity": "Serious",
+    "quick_fix": "Return proper HTTP 404 status for nonexistent pages."
+  },
+  {
+    "issue_name": "Slow TTFB / Heavy Scripts",
+    "severity": "Serious",
+    "quick_fix": "Defer non-critical JS and reduce bloated DOM size."
+  }
+]
