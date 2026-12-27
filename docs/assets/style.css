@@ -562,28 +562,6 @@
   max-width: 56ch;
 }
 
-/* CLI Section */
-.cli-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  gap: var(--gap-columns);
-  align-items: start;
-}
-
-.code-block {
-  background: var(--color-code-bg);
-  color: var(--color-code-ink);
-  padding: var(--space-md);
-  overflow-x: auto;
-  font-size: var(--text-sm);
-  line-height: 1.5;
-  margin: 0 0 var(--space-md);
-}
-
-.code-block:last-child {
-  margin-bottom: 0;
-}
-
 /* Closing Field Band */
 .close-grid {
   display: grid;
@@ -664,7 +642,6 @@
 @media (max-width: 64rem) {
   .hero-grid,
   .section-head,
-  .cli-grid,
   .close-grid {
     grid-template-columns: minmax(0, 1fr);
     min-height: 0;
