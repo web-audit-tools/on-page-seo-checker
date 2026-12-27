@@ -1,4 +1,4 @@
-# Instant On-Page SEO Audit on Any Open Tab
+# Instant on-page SEO audit on any open tab
 
 > Audit meta tags, H1 to H6 heading tree, keyword density, canonicals, and broken 404 links in 1 click.
 
