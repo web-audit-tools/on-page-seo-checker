@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Fix Broken Link Previews on X, Slack &amp; LinkedIn</title>
-  <meta name="description" content="Ensure every shared URL shows a sharp title, summary, and 1200×630 image." />
+  <meta name="description" content="Check Open Graph (og:title, og:description, og:image) and Twitter Card tags in Chrome so shared links look crisp across Slack, X, and LinkedIn." />
   <link rel="canonical" href="https://web-audit-tools.github.io/on-page-seo-checker/guides/open-graph-preview-checklist/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Fix Broken Link Previews on X, Slack &amp; LinkedIn" />
-  <meta property="og:description" content="Ensure every shared URL shows a sharp title, summary, and 1200×630 image." />
+  <meta property="og:description" content="Check Open Graph (og:title, og:description, og:image) and Twitter Card tags in Chrome so shared links look crisp across Slack, X, and LinkedIn." />
   <meta property="og:url" content="https://web-audit-tools.github.io/on-page-seo-checker/guides/open-graph-preview-checklist/" />
   <meta property="og:image" content="https://web-audit-tools.github.io/on-page-seo-checker/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SEO Checker & Site Analyzer","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://web-audit-tools.github.io/on-page-seo-checker/","installUrl":"https://chromewebstore.google.com/detail/bbgolfhloahnoeokgbhfopoeggmehdbi","downloadUrl":"https://chromewebstore.google.com/detail/bbgolfhloahnoeokgbhfopoeggmehdbi","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Instant on-page SEO audit: meta tags, H1 to H6 tree, keyword density & 404 links","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"3"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does my link show a blank box when shared on Slack or LinkedIn?","acceptedAnswer":{"@type":"Answer","text":"Missing og:image, relative image paths, or blocked crawler access usually cause blank link cards."}},{"@type":"Question","name":"What size works best for og:image?","acceptedAnswer":{"@type":"Answer","text":"1200 x 630 pixels (1.91:1 aspect ratio) displays cleanly across major platforms."}},{"@type":"Question","name":"Can I inspect Open Graph tags inside Chrome?","acceptedAnswer":{"@type":"Answer","text":"Yes. Check meta tags quickly before sharing URLs."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}},{"@type":"Question","name":"Does social metadata directly boost Google rankings?","acceptedAnswer":{"@type":"Answer","text":"It does not directly act as a ranking factor, though clean cards boost click-throughs and sharing."}},{"@type":"Question","name":"Does it work on localhost staging sites?","acceptedAnswer":{"@type":"Answer","text":"Yes, inspect the HTML tags directly in Chrome before deploying."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>Open Graph &amp; Social Preview Tag Checklist</h1>
-        <p class="lead">Ensure every shared URL shows a sharp title, summary, and 1200×630 image.</p>
+        <p class="lead">Check Open Graph (og:title, og:description, og:image) and Twitter Card tags in Chrome so shared links look crisp across Slack, X, and LinkedIn.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/bbgolfhloahnoeokgbhfopoeggmehdbi?utm_source=github_pages&amp;utm_medium=guide_hero&amp;utm_campaign=web-audit-tools__on-page-seo-checker&amp;utm_content=guides-open-graph-preview-checklist" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Guide</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (3)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Guide</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,39 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for SEO Checker in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>Clean 1200x630 social image</h3><p>Missing or tiny og:image tags make shared links look broken in group chats and social feeds.</p></div>
+      <div class="well"><h3>Unique og:title &amp; og:description</h3><p>Match page value clearly without clipping or boilerplate slogans.</p></div>
+      <div class="well"><h3>Absolute HTTPS image URLs</h3><p>Relative paths like /assets/og.png fail inside social crawlers; always use full https:// URLs.</p></div>
+      <div class="well"><h3>Match canonical URL</h3><p>Point og:url straight to the canonical page address.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>Social preview tag checklist</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>Confirm og:title, og:description, og:image, and og:url are all present.</li>
+          <li>Verify og:image uses a full https:// URL returning HTTP 200.</li>
+          <li>Check image dimensions (1200x630 horizontal aspect ratio works reliably everywhere).</li>
+          <li>Ensure twitter:card is set to summary_large_image for rich previews.</li>
+          <li>Test key landing pages once after deployment.</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install SEO Checker</h3><p>Add SEO Checker &amp; Site Analyzer free from the <a href="https://chromewebstore.google.com/detail/bbgolfhloahnoeokgbhfopoeggmehdbi?utm_source=github_pages&amp;utm_medium=guide_steps-inline&amp;utm_campaign=web-audit-tools__on-page-seo-checker&amp;utm_content=guides-open-graph-preview-checklist" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Audit meta tags, H1 to H6 structure, canonicals, Open Graph tags, keyword density, and broken links on any open tab in Chrome. Includes 40 technical SEO issue fixes, 45 CMS-by-business checklists, and a local HTML parser CLI.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Why does my link show a blank box when shared on Slack or LinkedIn?</h3><p>Missing og:image, relative image paths, or blocked crawler access usually cause blank link cards.</p></div>
+      <div class="faq-item"><h3>What size works best for og:image?</h3><p>1200 x 630 pixels (1.91:1 aspect ratio) displays cleanly across major platforms.</p></div>
+      <div class="faq-item"><h3>Can I inspect Open Graph tags inside Chrome?</h3><p>Yes. Check meta tags quickly before sharing URLs.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+      <div class="faq-item"><h3>Does social metadata directly boost Google rankings?</h3><p>It does not directly act as a ranking factor, though clean cards boost click-throughs and sharing.</p></div>
+      <div class="faq-item"><h3>Does it work on localhost staging sites?</h3><p>Yes, inspect the HTML tags directly in Chrome before deploying.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../on-page-seo-checklist/webflow-saas/"><span class="dir-name">Webflow (SaaS)</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../on-page-seo-checklist/webflow-local-dentist/"><span class="dir-name">Webflow (Local Dentist)</span><span class="dir-meta"></span></a>
